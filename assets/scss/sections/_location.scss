@@ -148,7 +148,7 @@
             .timeline-item:nth-child(2) {
                 .icon {
                     img {
-                        // max-width: 24px;
+                        max-width: 32px;
                     }
                 }
             }
@@ -231,7 +231,7 @@
                 .timeline-item:nth-child(2) {
                     .icon {
                         img {
-                            // max-width: calc((28px / 500px) * 100vw);
+                            max-width: calc((32px / 500px) * 100vw);
                         }
                     }
                 }

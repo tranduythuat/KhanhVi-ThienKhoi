@@ -8,11 +8,17 @@
     padding: 15% 0;
 
     h2 {
-        font-size: 18px;
+        font-size: 32px;
         font-weight: 300;
         color: $secondary-color;
         margin-bottom: 5%;
-        font-family: $font-Manchester;
+        font-family: $font-UVNKeChuyen3;
+
+        span {
+            font-size: 18px;
+            font-family: $font-QerginasFrenchstyle;
+            font-style: italic;
+        }
     }
 
     p {
@@ -80,6 +86,14 @@
 
         div:nth-child(even) {
             flex-direction: row-reverse;
+        }
+
+        .row:last-child {
+            justify-content: center;
+
+            .column {
+                max-width: 246px;
+            }
         }
     }
 
@@ -149,7 +163,11 @@
 
     @media (max-width: 500px) {
         h2 {
-            font-size: calc((18px / 500px) * 100vw);
+            font-size: calc((32px / 500px) * 100vw);
+
+            span {
+                font-size: calc((18px / 500px) * 100vw);
+            }
         }
 
         p {
