@@ -1,76 +1,89 @@
 @charset "UTF-8";
+
 @font-face {
   font-family: "1FTV-VIP-Bengoda";
   src: url("../../assets/fonts/1FTV-VIP-Bengoda.otf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "UVNKeChuyen3";
   src: url("../../assets/fonts/UVNKeChuyen3.woff") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Blushing-Rose";
   src: url("../../assets/fonts/1FTV-Blushing-Rose.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Qerginas-Frenchstyle";
   src: url("../../assets/fonts/1FTV-VIP-Qerginas-Frenchstyle-Serif.otf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "LORA-ITALIC-VARIABLEFONT_WGHT";
   src: url("../../assets/fonts/LORA-ITALIC-VARIABLEFONT_WGHT.TTF") format("TTF");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Lora";
   src: url("../../assets/fonts/LORA-VARIABLEFONT_WGHT (2).TTF") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "DesirableCalligraphy";
   src: url("../../assets/fonts/DFVN Desirable Calligraphy.otf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "UVNBucThu";
   src: url("../../assets/fonts/UVN Buc Thu.woff") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Kastria";
   src: url("../../assets/fonts/FC-Kastria.otf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Housttely";
   src: url("../../assets/fonts/SVN-Housttely-Signature.otf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Manchester";
   src: url("../../assets/fonts/SVN-Manchester-Park.otf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: "Heartbeat";
   src: url("../../assets/fonts/UTM-AS-Heartbeat.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
+
 *,
 *::after,
 *::before {
@@ -214,20 +227,20 @@ section {
   color: #806d34;
 }
 
-.navbar-container input[type=checkbox]:checked ~ .menu-items {
+.navbar-container input[type=checkbox]:checked~.menu-items {
   transform: translateX(0);
   opacity: 1;
 }
 
-.navbar-container input[type=checkbox]:checked ~ .hamburger-lines .line1 {
+.navbar-container input[type=checkbox]:checked~.hamburger-lines .line1 {
   transform: rotate(42deg);
 }
 
-.navbar-container input[type=checkbox]:checked ~ .hamburger-lines .line2 {
+.navbar-container input[type=checkbox]:checked~.hamburger-lines .line2 {
   transform: scaleY(0);
 }
 
-.navbar-container input[type=checkbox]:checked ~ .hamburger-lines .line3 {
+.navbar-container input[type=checkbox]:checked~.hamburger-lines .line3 {
   transform: rotate(-42deg);
 }
 
@@ -240,6 +253,7 @@ section {
   cursor: pointer;
   z-index: 100001;
 }
+
 .music-box .label {
   display: flex;
   justify-content: center;
@@ -253,6 +267,7 @@ section {
   height: 100%;
   overflow: hidden;
 }
+
 .music-box .label .musicLabel {
   width: 100%;
   text-align: left;
@@ -265,6 +280,7 @@ section {
   border: 1px solid rgba(48, 44, 42, 0.124);
   opacity: 0.9;
 }
+
 .music-box .player {
   max-width: 55px;
   width: 105%;
@@ -284,33 +300,41 @@ section {
   body {
     font-size: 2.2vw;
   }
+
   .navbar-container input[type=checkbox] {
     top: 1.6%;
     right: 2.2%;
     max-width: 6vw;
   }
+
   .navbar-container .hamburger-lines {
     top: 1.6%;
     right: 2.2%;
     width: 6vw;
   }
+
   .navbar .menu-items li {
     padding: 5% 6%;
     font-size: 2.9vw;
   }
+
   .music-box {
     bottom: 2vw;
   }
+
   .music-box .label {
     max-width: 60vw;
   }
+
   .music-box .label .musicLabel {
     font-size: 2.4vw;
   }
+
   .music-box .player {
     max-width: 11vw;
   }
 }
+
 .spin {
   animation: spin 4s linear infinite;
 }
@@ -320,10 +344,12 @@ section {
   0% {
     transform: rotate(0deg);
   }
+
   100% {
     transform: rotate(360deg);
   }
 }
+
 header {
   display: flex;
   justify-content: center;
@@ -340,6 +366,7 @@ header {
   align-items: center;
   margin: 100px 0;
 }
+
 .image-wrapper img {
   width: 320px;
   border-radius: 16px;
@@ -383,6 +410,7 @@ header {
   width: 100%;
   max-width: 500px;
 }
+
 .letter-section .content {
   width: 100%;
   aspect-ratio: 500/891;
@@ -401,12 +429,14 @@ header {
   perspective: 1000px;
   padding-bottom: 15%;
 }
+
 .letter-section .content.nhagai {
   background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/PhuongChi-TheLam/letter_nhagai.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
+
 @media (max-width: 500px) {
   .letter-section .content .subtext {
     font-size: 4.2vw;
@@ -420,6 +450,7 @@ header {
   perspective: 1000px;
   background-color: #5a3a21;
 }
+
 .cover img {
   width: 100%;
   height: 100%;
@@ -433,11 +464,12 @@ header {
   position: relative;
   overflow: hidden;
 }
+
 .greeting::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("../../assets/images/couple/greeting_bg.jpg");
+  background-image: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/KhanhVi-ThienKhoi/couple/greeting_bg.jpg");
   background-size: 120%;
   background-position: left center;
   filter: blur(5px);
@@ -445,6 +477,7 @@ header {
   /* tránh viền trắng khi blur */
   z-index: 0;
 }
+
 .greeting .content {
   width: 100%;
   max-width: 364px;
@@ -457,12 +490,14 @@ header {
   justify-content: center;
   flex-direction: column;
 }
+
 .greeting .content h2 {
   font-size: 18px;
   font-weight: 300;
   color: #5a3a21;
   padding-bottom: 6%;
 }
+
 .greeting .content p {
   text-align: justify;
   text-align-last: center;
@@ -470,21 +505,25 @@ header {
   line-height: 180%;
   margin: 0 13%;
 }
+
 .greeting .content .signature {
   display: flex;
   align-items: center;
   justify-content: center;
   margin-top: 2%;
 }
+
 .greeting .content .signature .img-box {
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .greeting .content .signature .img-box img.logo-couple {
   width: 35px;
   height: auto;
 }
+
 .greeting .content .signature .wife-name,
 .greeting .content .signature .husband-name {
   width: 32%;
@@ -492,6 +531,7 @@ header {
   justify-content: center;
   align-items: center;
 }
+
 .greeting .content .signature p {
   display: block;
   font-size: 16px;
@@ -500,19 +540,24 @@ header {
   color: #5a3a21;
   padding: 0;
 }
+
 @media (max-width: 500px) {
   .greeting .content {
     max-width: 72.8vw;
   }
+
   .greeting .content h2 {
     font-size: 3.6vw;
   }
+
   .greeting .content p {
     font-size: 2.2vw;
   }
+
   .greeting .content .signature .img-box img.logo-couple {
     width: 7vw;
   }
+
   .greeting .content .signature p {
     font-size: 3.2vw;
   }
@@ -524,12 +569,14 @@ header {
   width: 100%;
   aspect-ratio: 500/890;
 }
+
 .couple h2 {
   font-size: 22px;
   font-weight: 300;
   color: #5a3a21;
-  padding-bottom: 6%;
+  padding-bottom: 8%;
 }
+
 .couple .couple-photo {
   max-width: 185px;
   aspect-ratio: 200/293;
@@ -537,6 +584,7 @@ header {
   box-shadow: 1px 1px 4px 2px rgb(140, 140, 140);
   position: relative;
 }
+
 .couple .couple-photo .frame {
   border-top: 10px solid #eeede8;
   border-right: 10px solid #eeede8;
@@ -544,8 +592,9 @@ header {
   border-bottom: 35px solid #eeede8;
   width: 100%;
   height: 100%;
-  background: url("../../assets/images/couple/couple_frame.jpg") no-repeat 50% 50%/100%;
+  background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/KhanhVi-ThienKhoi/couple/couple_frame.jpg") no-repeat 50% 50%/100%;
 }
+
 .couple .couple-photo .tape {
   position: absolute;
   max-width: 110px;
@@ -554,9 +603,11 @@ header {
   left: 50%;
   transform: translateX(-50%);
 }
+
 .couple .save-the-date {
-  margin: 10% 0;
+  margin: 8% 0 5%;
 }
+
 .couple .save-the-date p {
   font-family: "1FTV-VIP-Bengoda", sans-serif;
   color: #2c2722;
@@ -564,25 +615,32 @@ header {
   transform: rotate(-5deg);
   font-size: 52px;
 }
+
 .couple .subtext {
   padding: 0 10%;
 }
+
 .couple .subtext p {
   line-height: 180%;
 }
+
 .couple .date-time {
   color: #5a3a21;
   padding: 0;
 }
+
 .couple .date-time .label {
   font-size: 14px;
 }
+
 .couple .date-time .date {
   font-size: 37px;
 }
+
 .couple .date-time .time {
   font-size: 24px;
 }
+
 .couple .countdown {
   display: flex;
   justify-content: center;
@@ -593,43 +651,55 @@ header {
   padding-bottom: 2%;
   width: 70%;
 }
+
 .couple .countdown .item {
   width: 100%;
   padding: 0 5%;
 }
+
 .couple .countdown .item p.value {
   font-size: 39px;
 }
+
 .couple .countdown .item p.title {
   font-size: 8.4px;
   text-transform: uppercase;
 }
+
 .couple.vows {
   aspect-ratio: 500/375;
   background: url("../../assets/images/savethedate_bottom_bg.webp") no-repeat 0% 100%/contain, url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/huy-doan/base-our-story-bg.webp") no-repeat bottom/cover;
 }
+
 @media (max-width: 500px) {
   .couple h2 {
     font-size: 4.4vw;
   }
+
   .couple .couple-photo {
     max-width: 40vw;
   }
+
   .couple .save-the-date p {
     font-size: 10.4vw;
   }
+
   .couple .date-time .label {
     font-size: 2.8vw;
   }
+
   .couple .date-time .date {
     font-size: 7.5vw;
   }
+
   .couple .date-time .time {
     font-size: 4.8vw;
   }
+
   .couple .countdown .item p.value {
     font-size: 7.8vw;
   }
+
   .couple .countdown .item p.title {
     font-size: 1.8vw;
   }
@@ -643,11 +713,12 @@ header {
   position: relative;
   overflow: hidden;
 }
+
 .location::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../assets/images/map_bg.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/KhanhVi-ThienKhoi/map_bg.jpg");
   background-size: cover;
   background-position: top;
   filter: blur(4px);
@@ -655,6 +726,7 @@ header {
   /* tránh viền trắng khi blur */
   z-index: 0;
 }
+
 .location .frame {
   max-width: 363px;
   width: 100%;
@@ -664,33 +736,41 @@ header {
   margin-top: 14%;
   margin-bottom: 6%;
 }
+
 .location .frame .label {
   margin-top: 8%;
   font-size: 20px;
   color: #5a3a21;
 }
+
 .location .frame .location-name {
   margin-top: 11%;
   font-size: 22px;
   font-weight: 300;
   color: #5a3a21;
 }
+
 .location .frame .address {
   font-size: 12px;
   margin-bottom: 3%;
+  line-height: 1.8;
 }
+
 .location .frame .address span {
   font-size: 16px;
   font-family: "Lora", sans-serif;
 }
+
 .location .frame .map {
-  margin: 2% 0 4%;
+  margin: 2% 0 0%;
 }
+
 .location .frame .map img {
   max-width: 316px;
   width: 100%;
   height: auto;
 }
+
 .location .frame .btn-map {
   display: inline-block;
   text-decoration: none;
@@ -700,6 +780,7 @@ header {
   border-radius: 5px;
   margin-bottom: 8%;
 }
+
 .location .timeline {
   width: 100%;
   display: flex;
@@ -707,82 +788,110 @@ header {
   flex-direction: column;
   align-items: center;
 }
+
 .location .timeline .logo {
   margin: 4% 0 5%;
 }
+
 .location .timeline .logo img {
   max-width: 37px;
   width: 100%;
   height: auto;
 }
+
 .location .timeline .title {
   font-size: 16.38px;
   color: #eeede8;
   margin-bottom: 5%;
 }
+
 .location .timeline .time-box {
   width: 40%;
 }
+
 .location .timeline .time-box .timeline-item {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-bottom: 10%;
 }
+
 .location .timeline .time-box .timeline-item .icon {
+  width: 100%;
+  max-width: 34px;
+  aspect-ratio: 10/6;
   margin-right: 6%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .location .timeline .time-box .timeline-item .icon img {
-  max-width: 24px;
   width: 100%;
+  max-width: 28px;
   height: auto;
 }
+
 .location .timeline .time-box .timeline-item .description {
   width: 60%;
   font-size: 13.77px;
   color: #eeede8;
   text-align: left;
 }
+
 .location .timeline .time-box .timeline-item:nth-child(2) .icon img {
-  max-width: 32px;
+  max-width: 34px;
 }
+
 @media (max-width: 500px) {
   .location .frame {
     max-width: 72.6vw;
   }
+
   .location .frame .label {
     font-size: 4vw;
   }
+
   .location .frame .location-name {
     font-size: 4.4vw;
   }
+
   .location .frame .address {
     font-size: 2.4vw;
   }
+
   .location .frame .address span {
     font-size: 3.2vw;
   }
+
   .location .frame .map img {
     max-width: 63.2vw;
   }
+
   .location .frame .btn-map {
     font-size: 2.2vw;
   }
+
   .location .timeline .logo img {
     max-width: 7.4vw;
   }
+
   .location .timeline .title {
     font-size: 3.3vw;
   }
-  .location .timeline .time-box .timeline-item .icon img {
-    max-width: 4vw;
+
+  .location .timeline .time-box .timeline-item .icon {
+    max-width: 6.8vw;
   }
+
+  .location .timeline .time-box .timeline-item .icon img {
+    max-width: 5.6vw;
+  }
+
   .location .timeline .time-box .timeline-item .description {
     font-size: 2.7vw;
   }
+
   .location .timeline .time-box .timeline-item:nth-child(2) .icon img {
     max-width: 6.4vw;
   }
@@ -794,30 +903,36 @@ header {
   width: 100%;
   aspect-ratio: 500/890;
 }
+
 .our-story .logo {
   max-width: 33px;
   width: 100%;
   margin-bottom: 4%;
 }
+
 .our-story .logo img {
   width: 100%;
   height: auto;
 }
+
 .our-story h2 {
   font-size: 14.98px;
   color: #5a3a21;
   font-weight: 300;
   margin-bottom: 3%;
 }
+
 .our-story h3 {
   font-size: 31px;
   color: #5a3a21;
   font-weight: 300;
 }
+
 .our-story p.subtext {
   color: #5a3a21;
   font-size: 13px;
 }
+
 .our-story .photo {
   max-width: 310px;
   width: 100%;
@@ -825,37 +940,46 @@ header {
   margin: 4% 0;
   perspective: 1000px;
 }
+
 .our-story .photo img {
   width: 100%;
   height: 100%;
   object-position: 100% 49%;
   object-fit: cover;
 }
+
 .our-story .text {
   text-align: justify;
   text-align-last: center;
   padding: 0 18%;
 }
+
 .our-story .text p {
   margin-bottom: 5%;
   line-height: 180%;
 }
+
 @media (max-width: 500px) {
   .our-story .logo {
     max-width: 6.8vw;
   }
+
   .our-story h2 {
     font-size: 2.996vw;
   }
+
   .our-story h3 {
     font-size: 6.2vw;
   }
+
   .our-story p.subtext {
     font-size: 2.6vw;
   }
+
   .our-story .photo {
     max-width: 62vw;
   }
+
   .our-story .text p {
     font-size: 2.2vw;
   }
@@ -867,6 +991,7 @@ header {
   width: 100%;
   padding: 15% 0;
 }
+
 .photos h2 {
   font-size: 32px;
   font-weight: 300;
@@ -874,11 +999,13 @@ header {
   margin-bottom: 5%;
   font-family: "UVNKeChuyen3", sans-serif;
 }
+
 .photos h2 span {
   font-size: 18px;
   font-family: "Qerginas-Frenchstyle", sans-serif;
   font-style: italic;
 }
+
 .photos p {
   padding: 0 10%;
   text-align: justify;
@@ -886,61 +1013,66 @@ header {
   margin-bottom: 10%;
   line-height: 180%;
 }
+
 .photos .photo-grid {
   width: 100%;
   padding: 0 7%;
 }
+
 .photos .photo-grid .row {
   display: flex;
   max-width: 432px;
   width: 100%;
   aspect-ratio: 432/144;
 }
+
 .photos .photo-grid .row .column {
   margin: 1.1%;
   perspective: 1000px;
 }
+
 .photos .photo-grid .row .column:first-child {
   aspect-ratio: 246/132;
   width: 100%;
   max-width: 246px;
 }
+
 .photos .photo-grid .row .column:first-child .img-box {
   overflow: hidden;
   background-color: #5a3a21;
   width: 100%;
   height: 100%;
 }
+
 .photos .photo-grid .row .column:first-child .img-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
 .photos .photo-grid .row .column:last-child {
   width: 100%;
   aspect-ratio: 164/134;
   max-width: 164px;
 }
+
 .photos .photo-grid .row .column:last-child .img-box {
   background-color: #5a3a21;
   overflow: hidden;
   width: 100%;
   height: 100%;
 }
+
 .photos .photo-grid .row .column:last-child .img-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
 .photos .photo-grid div:nth-child(even) {
   flex-direction: row-reverse;
 }
-.photos .photo-grid .row:last-child {
-  justify-content: center;
-}
-.photos .photo-grid .row:last-child .column {
-  max-width: 246px;
-}
+
 .photos .photo-preview {
   position: fixed;
   inset: 0;
@@ -953,24 +1085,29 @@ header {
   visibility: hidden;
   transition: opacity 0.3s ease, visibility 0.3s ease;
 }
+
 .photos .photo-preview.is-open {
   opacity: 1;
   visibility: visible;
 }
+
 .photos .preview-swiper {
   width: 100%;
   height: 100%;
 }
+
 .photos .preview-swiper .swiper-slide {
   display: flex;
   align-items: center;
   justify-content: center;
 }
+
 .photos .preview-swiper img {
   max-width: 90%;
   max-height: 90%;
   object-fit: contain;
 }
+
 .photos .preview-close {
   position: absolute;
   top: 20px;
@@ -982,6 +1119,7 @@ header {
   font-size: 40px;
   cursor: pointer;
 }
+
 .photos .preview-counter {
   position: absolute;
   bottom: 25px;
@@ -991,37 +1129,47 @@ header {
   color: white;
   font-size: 14px;
 }
+
 .photos .swiper-button-prev,
 .photos .swiper-button-next {
   color: #5a3a21;
 }
+
 @media (max-width: 500px) {
   .photos h2 {
     font-size: 6.4vw;
   }
+
   .photos h2 span {
     font-size: 3.6vw;
   }
+
   .photos p {
     font-size: 2.2vw;
   }
+
   .photos .photo-grid .row {
     max-width: 86.4vw;
   }
+
   .photos .photo-grid .row .column:first-child {
     max-width: 49.2vw;
   }
+
   .photos .photo-grid .row .column:last-child {
     max-width: 32.8vw;
   }
+
   .photos .swiper-button-prev,
   .photos .swiper-button-next {
     width: 4.8vw;
   }
+
   .photos .swiper-button-next,
   .photos .swiper-rtl .swiper-button-prev {
     right: 6%;
   }
+
   .photos .swiper-button-prev,
   .photos .swiper-rtl .swiper-button-next {
     left: 6%;
@@ -1035,11 +1183,12 @@ header {
   position: relative;
   overflow: hidden;
 }
+
 .rsvp::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("../../assets/images/couple/greeting_bg.jpg");
+  background-image: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/KhanhVi-ThienKhoi/couple/greeting_bg.jpg");
   background-size: 145%;
   background-position: 23% 50%;
   filter: blur(4px);
@@ -1047,6 +1196,7 @@ header {
   /* tránh viền trắng khi blur */
   z-index: 0;
 }
+
 .rsvp .content {
   background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/huy-doan/rsvp_paper.png") no-repeat center/cover;
   max-width: 368px;
@@ -1056,28 +1206,34 @@ header {
   z-index: 1;
   padding: 5% 7%;
 }
+
 .rsvp h2.title {
   font-size: 18px;
   font-weight: 300;
   color: #5a3a21;
   margin-top: 5%;
 }
+
 .rsvp p.subtext {
   text-align: justify;
   text-align-last: center;
   line-height: 180%;
   margin: 5% 0;
 }
+
 .rsvp #rsvp-form {
   width: 100%;
 }
+
 .rsvp .form-group {
   width: 100%;
   margin-bottom: 5%;
 }
+
 .rsvp .form-group input[type=radio] {
   display: none;
 }
+
 .rsvp .form-group .radio-button {
   display: flex;
   justify-content: center;
@@ -1090,16 +1246,19 @@ header {
   border: 1px solid #5a3a21;
   cursor: pointer;
 }
-.rsvp .form-group input[type=radio]:hover + .radio-button {
+
+.rsvp .form-group input[type=radio]:hover+.radio-button {
   background-color: #5a3a21;
   color: #ffffff;
   transition: 0.3s ease;
 }
-.rsvp .form-group input[type=radio]:checked + .radio-button {
+
+.rsvp .form-group input[type=radio]:checked+.radio-button {
   background-color: #5a3a21;
   color: #ffffff;
   border-color: #5a3a21;
 }
+
 .rsvp .form-group input.input-text {
   width: 100%;
   padding: 3% 3%;
@@ -1111,9 +1270,11 @@ header {
   background-color: transparent;
   font-size: 11.2px;
 }
+
 .rsvp .form-group input.input-text::placeholder {
   font-size: 0.8em;
 }
+
 .rsvp .form-group textarea.input-text {
   font-size: 11px;
   max-width: 311px;
@@ -1128,22 +1289,27 @@ header {
   resize: none;
   margin-bottom: 8%;
 }
+
 .rsvp .form-group.guest-number {
   margin-top: 25%;
 }
+
 .rsvp .form-group.options-group {
   display: flex;
   justify-content: space-between;
   margin-top: 29%;
 }
+
 .rsvp .form-group.relation-group {
   display: flex;
   justify-content: space-between;
   margin-top: 5%;
 }
+
 .rsvp .wish-box {
   text-align: center;
 }
+
 .rsvp .wish-box h2 {
   font-size: 16.66px;
   font-weight: 300;
@@ -1151,16 +1317,19 @@ header {
   margin-top: 20%;
   margin-bottom: 5%;
 }
+
 .rsvp .wish-box p {
   text-align: justify;
   text-align-last: center;
   line-height: 180%;
   margin-bottom: 5%;
 }
+
 .rsvp .form-actions {
   display: flex;
   justify-content: center;
 }
+
 .rsvp .form-actions button.btn {
   background-color: #5a3a21;
   font-family: "Lora", sans-serif;
@@ -1174,36 +1343,46 @@ header {
   font-size: 11px;
   cursor: pointer;
 }
+
 .rsvp .form-actions button.btn:hover {
   color: #fff;
   background-color: #2c2722;
 }
+
 @media (max-width: 500px) {
   .rsvp .content {
     max-width: 73.6vw;
   }
+
   .rsvp h2.title {
     font-size: 3.6vw;
   }
+
   .rsvp p.subtext {
     font-size: 2.2vw;
   }
+
   .rsvp .form-group .radio-button {
     font-size: 1.8vw;
     width: 27.5vw;
   }
+
   .rsvp .form-group input.input-text {
     font-size: 2.25vw;
   }
+
   .rsvp .form-group textarea.input-text {
     font-size: 1.8vw;
   }
+
   .rsvp .wish-box h2 {
     font-size: 3.332vw;
   }
+
   .rsvp .wish-box p {
     font-size: 2.2vw;
   }
+
   .rsvp .form-actions button.btn {
     font-size: 2.2vw;
   }
@@ -1212,6 +1391,7 @@ header {
 .qrcode {
   width: 100%;
 }
+
 .qrcode .content {
   display: flex;
   justify-content: center;
@@ -1221,19 +1401,23 @@ header {
   width: 100%;
   background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/huy-doan/photo-bg.webp") repeat center/contain;
 }
+
 .qrcode .content .wax-box img {
   max-width: 100px;
   width: 100%;
   height: auto;
 }
+
 .qrcode .content .subtext {
   font-size: 14px;
   margin: 3% 0;
 }
+
 @media (max-width: 500px) {
   .qrcode .content .wax-box img {
     max-width: 20vw;
   }
+
   .qrcode .content .subtext {
     font-size: 2.8vw;
   }
@@ -1256,12 +1440,14 @@ div:where(.swal2-container) div:where(.swal2-actions) {
   display: flex;
   flex-direction: row-reverse;
 }
+
 .qrcode-box .item {
   width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
+
 .qrcode-box .item .info {
   margin: 3% 0;
   line-height: 1.5;
@@ -1269,11 +1455,13 @@ div:where(.swal2-container) div:where(.swal2-actions) {
   font-weight: bold;
   text-transform: uppercase;
 }
+
 .qrcode-box .item .qrcode-img {
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .qrcode-box .item .qrcode-img img {
   max-width: 150px;
   width: 100%;
@@ -1284,10 +1472,12 @@ div:where(.swal2-container) div:where(.swal2-actions) {
   text-align: center;
   align-items: center;
 }
+
 @media (max-width: 500px) {
   .qrcode-box .item .info {
     font-size: 2.8vw;
   }
+
   .qrcode-box .item .qrcode-img img {
     max-width: 30vw;
     border-radius: 2vw;
@@ -1298,22 +1488,26 @@ div:where(.swal2-container) div:where(.swal2-actions) {
   div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm) {
     font-size: 3.2vw !important;
   }
+
   .qrcode-box .item .info {
     font-size: 2.8vw;
   }
 }
+
 .thankyou {
   background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/huy-doan/our-story-bg.webp") no-repeat center/cover, url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/huy-doan/base-our-story-bg.webp") no-repeat bottom/cover;
   max-width: 500px;
   width: 100%;
   aspect-ratio: 500/890;
 }
+
 .thankyou h2 {
   font-size: 20.83px;
   font-weight: 300;
   color: #5a3a21;
   margin-bottom: 6%;
 }
+
 .thankyou .photo {
   max-width: 305px;
   width: 100%;
@@ -1323,43 +1517,54 @@ div:where(.swal2-container) div:where(.swal2-actions) {
   overflow: hidden;
   background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/PhuongChi-TheLam/album/7.webp") no-repeat 100% 34%/120%;
 }
+
 .thankyou .photo img {
   width: 120%;
   height: 100%;
   object-position: 100% 72%;
   object-fit: cover;
 }
+
 .thankyou .subtext {
   padding: 0 20%;
 }
+
 .thankyou .subtext .divider {
   margin-bottom: 6%;
 }
+
 .thankyou .subtext .divider img {
   width: 26px;
   height: auto;
 }
+
 .thankyou .subtext .divider:last-child img {
   transform: rotate(180deg);
 }
+
 .thankyou .subtext .text {
   text-align: justify;
   text-align-last: center;
 }
+
 .thankyou .subtext .text p {
   padding-bottom: 6%;
   line-height: 1.8;
 }
+
 @media (max-width: 500px) {
   .thankyou h2 {
     font-size: 4.166vw;
   }
+
   .thankyou .photo {
     max-width: 61vw;
   }
+
   .thankyou .subtext .divider img {
     width: 5.2vw;
   }
+
   .thankyou .subtext .text p {
     font-size: 2.2vw;
   }

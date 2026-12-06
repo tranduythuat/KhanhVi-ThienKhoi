@@ -603,7 +603,7 @@
       name,
       confirm,
       guest_number,
-      wish,
+      relation = "",
     } = data;
 
     // if (confirm === "Yes") {
@@ -668,6 +668,7 @@
       didOpen: () => Swal.showLoading(),
     });
 
+    const sheetURL = "https://script.google.com/macros/s/AKfycbwb0uuPQmSLQFfGjv_poZjnY9UmvMYf4LcE0gliWj6z1GOngVp_Bj8bJgDC-Wacacle/exec?sheet=confirm";
     // const sheetURL = formType === "nhatrai"
     //   ? "https://script.google.com/macros/s/AKfycbxqjlj3MXg9rzKcg-4XSdg24aR9zObC2iNDPQDGD9VtS-pFMlitYMFrDTyD_wzF0Og6vQ/exec?sheet=nha_trai"
     //   : "https://script.google.com/macros/s/AKfycbxqjlj3MXg9rzKcg-4XSdg24aR9zObC2iNDPQDGD9VtS-pFMlitYMFrDTyD_wzF0Og6vQ/exec?sheet=nha_gai";
@@ -680,7 +681,7 @@
           name,
           confirm,
           guest_number,
-          wish,
+          relation,
         }),
       });
 
