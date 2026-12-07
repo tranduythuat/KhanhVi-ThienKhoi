@@ -1,0 +1,64 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.hero {
+    width: 100%;
+    background:
+        linear-gradient(to top, #000000ce, #00000000, #00000000, #00000000),
+        url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/KhanhVi-ThienKhoi/couple/hero.jpg') no-repeat center / cover;
+
+    .content {
+        width: 100%;
+        aspect-ratio: 500 / 800;
+        color: #fff;
+        display: flex;
+        justify-content: flex-end;
+        flex-direction: column;
+        position: relative;
+        padding-bottom: 5%;
+
+        .logo {
+            position: absolute;
+            top: 3%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 10%;
+
+            img {
+                width: 100%;
+                height: auto;
+                max-width: 60px;
+            }
+
+        }
+
+        .subtext {
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        .couple-name {
+            font-size: 42px;
+            font-family: $font-UVNKeChuyen3;
+        }
+
+        @media (max-width: 500px) {
+            .logo {
+
+                img {
+                    max-width: calc((60 / 500) * 100vw);
+                }
+
+            }
+
+            .subtext {
+                font-size: calc((16 / 500) * 100vw);
+            }
+
+            .couple-name {
+                font-size: calc((42 / 500) * 100vw);
+            }
+        }
+    }
+
+}
