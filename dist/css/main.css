@@ -398,7 +398,7 @@ header {
       font-size: 16px;
       text-transform: uppercase; }
     .hero .content .couple-name {
-      font-size: 42px;
+      font-size: 38px;
       font-family: "UVNKeChuyen3", sans-serif; }
     @media (max-width: 500px) {
       .hero .content .logo img {
@@ -406,7 +406,7 @@ header {
       .hero .content .subtext {
         font-size: calc((16 / 500) * 100vw); }
       .hero .content .couple-name {
-        font-size: calc((42 / 500) * 100vw); } }
+        font-size: calc((38 / 500) * 100vw); } }
 
 @use "../variables" as *;
 @use "../mixins" as *;
@@ -518,13 +518,13 @@ header {
     .couple .couple-names .script-name {
       color: #5a3a21ff;
       font-family: "UVNKeChuyen3", sans-serif;
-      font-size: 42px;
+      font-size: 36px;
       line-height: 1.45;
       white-space: nowrap; }
     .couple .couple-names .role {
       font-size: 18px; }
     .couple .couple-names .ampersand {
-      margin: 5% 0 2%;
+      margin: 2% 0 5%;
       font-family: "UVNKeChuyen3", sans-serif;
       font-size: 38px;
       line-height: 1; }
@@ -556,7 +556,7 @@ header {
     .couple .couple-names .role {
       font-size: 4vw; }
     .couple .couple-names .script-name {
-      font-size: calc((42 / 500) * 100vw); }
+      font-size: calc((36 / 500) * 100vw); }
     .couple .couple-names .ampersand {
       font-size: 10vw; }
     .couple .date-time .lunar-date {
