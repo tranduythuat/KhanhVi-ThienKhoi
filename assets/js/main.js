@@ -806,7 +806,7 @@
   function init() {
     gsap.registerPlugin(ScrollTrigger);
     initPage();
-    initMenu();
+    // initMenu();
     // initLetterAnimation();
     initAnimations();
     initSwiper();
