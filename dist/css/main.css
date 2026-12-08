@@ -469,7 +469,7 @@ header {
         align-items: center; }
       .greeting .content .signature p {
         display: block;
-        font-size: 24px;
+        font-size: 26px;
         font-family: '1FTV-VIP-Bengoda', sans-serif;
         font-weight: 300;
         color: #5a3a21ff;
@@ -485,7 +485,7 @@ header {
       .greeting .content .signature .img-box img.logo-couple {
         width: calc((35 / 500) * 100vw); }
       .greeting .content .signature p {
-        font-size: calc((24 / 500) * 100vw); } }
+        font-size: calc((26 / 500) * 100vw); } }
 
 @use "../variables" as *;
 .couple {
