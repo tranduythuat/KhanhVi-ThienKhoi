@@ -463,13 +463,13 @@ header {
           height: auto; }
       .greeting .content .signature .wife-name,
       .greeting .content .signature .husband-name {
-        width: 32%;
+        width: 36%;
         display: flex;
         justify-content: center;
         align-items: center; }
       .greeting .content .signature p {
         display: block;
-        font-size: 16px;
+        font-size: 21px;
         font-family: '1FTV-VIP-Bengoda', sans-serif;
         font-weight: 300;
         color: #5a3a21ff;
@@ -484,7 +484,7 @@ header {
       .greeting .content .signature .img-box img.logo-couple {
         width: calc((35 / 500) * 100vw); }
       .greeting .content .signature p {
-        font-size: calc((16 / 500) * 100vw); } }
+        font-size: calc((21 / 500) * 100vw); } }
 
 @use "../variables" as *;
 .couple {
@@ -631,13 +631,14 @@ header {
     .location .timeline .logo {
       margin: 4% 0 5%; }
       .location .timeline .logo img {
-        max-width: 37px;
+        max-width: 48px;
         width: 100%;
         height: auto; }
     .location .timeline .title {
-      font-size: 16.38px;
+      font-size: 27px;
       color: #eeede8ff;
-      margin-bottom: 5%; }
+      margin-bottom: 5%;
+      font-weight: bold; }
     .location .timeline .time-box {
       width: 40%; }
       .location .timeline .time-box .timeline-item {
@@ -658,10 +659,11 @@ header {
             max-width: 28px;
             height: auto; }
         .location .timeline .time-box .timeline-item .description {
-          width: 60%;
-          font-size: 13.77px;
+          width: 71%;
+          font-size: 17px;
           color: #eeede8ff;
-          text-align: left; }
+          text-align: left;
+          font-weight: bold; }
       .location .timeline .time-box .timeline-item:nth-child(2) .icon img {
         max-width: 34px; }
   @media (max-width: 500px) {
@@ -680,15 +682,15 @@ header {
       .location .frame .btn-map {
         font-size: 2.2vw; }
     .location .timeline .logo img {
-      max-width: calc((37 / 500) * 100vw); }
+      max-width: calc((48 / 500) * 100vw); }
     .location .timeline .title {
-      font-size: 3.3vw; }
+      font-size: calc((27 / 500) * 100vw); }
     .location .timeline .time-box .timeline-item .icon {
       max-width: calc((34 / 500) * 100vw); }
       .location .timeline .time-box .timeline-item .icon img {
         max-width: calc((28 / 500) * 100vw); }
     .location .timeline .time-box .timeline-item .description {
-      font-size: 2.7vw; }
+      font-size: calc((17 / 500) * 100vw); }
     .location .timeline .time-box .timeline-item:nth-child(2) .icon img {
       max-width: calc((32px / 500px) * 100vw); } }
 
@@ -915,17 +917,18 @@ header {
     aspect-ratio: 368 / 729;
     position: relative;
     z-index: 1;
-    padding: 5% 7%; }
+    padding: 5% 5%; }
   .rsvp h2.title {
     font-size: 18px;
     font-weight: 300;
     color: #5a3a21ff;
-    margin-top: 5%; }
+    margin-top: 0%; }
   .rsvp p.subtext {
     text-align: justify;
     text-align-last: center;
     line-height: 180%;
-    margin: 5% 0; }
+    margin: 2% 0 5%;
+    font-size: 14px; }
   .rsvp #rsvp-form {
     width: 100%; }
   .rsvp .form-group {
@@ -937,9 +940,9 @@ header {
       display: flex;
       justify-content: center;
       align-items: center;
-      font-size: .8em;
+      font-size: 12px;
       padding: 1% 0;
-      width: 138px;
+      width: 152px;
       aspect-ratio: 138 / 32;
       border-radius: 6px;
       border: 1px solid #5a3a21ff;
@@ -961,9 +964,10 @@ header {
       box-sizing: border-box;
       outline: none;
       background-color: transparent;
-      font-size: 11.2px; }
+      font-size: 13px; }
     .rsvp .form-group input.input-text::placeholder {
-      font-size: .8em; }
+      font-weight: bold;
+      color: black; }
     .rsvp .form-group textarea.input-text {
       font-size: 11px;
       max-width: 311px;
@@ -982,7 +986,7 @@ header {
   .rsvp .form-group.options-group {
     display: flex;
     justify-content: space-between;
-    margin-top: 29%; }
+    margin-top: 18%; }
   .rsvp .form-group.relation-group {
     display: flex;
     justify-content: space-between;
@@ -1013,7 +1017,7 @@ header {
       text-decoration: none;
       display: inline-block;
       border-radius: 8px;
-      font-size: 11px;
+      font-size: 13px;
       cursor: pointer; }
     .rsvp .form-actions button.btn:hover {
       color: #fff;
@@ -1024,12 +1028,12 @@ header {
     .rsvp h2.title {
       font-size: calc((18/ 500) * 100vw); }
     .rsvp p.subtext {
-      font-size: calc(($base-font-size / 500px) * 100vw); }
+      font-size: calc((14px / 500px) * 100vw); }
     .rsvp .form-group .radio-button {
-      font-size: 1.8vw;
-      width: 27.5vw; }
+      font-size: calc((12px / 500px) * 100vw);
+      width: calc((152px / 500px) * 100vw); }
     .rsvp .form-group input.input-text {
-      font-size: 2.25vw; }
+      font-size: calc((13px / 500px) * 100vw); }
     .rsvp .form-group textarea.input-text {
       font-size: 1.8vw; }
     .rsvp .wish-box h2 {
@@ -1037,7 +1041,7 @@ header {
     .rsvp .wish-box p {
       font-size: calc(($base-font-size / 500px) * 100vw); }
     .rsvp .form-actions button.btn {
-      font-size: 2.2vw; } }
+      font-size: calc((13px / 500px) * 100vw); } }
 
 @use "../variables" as *;
 @use "../mixins" as *;

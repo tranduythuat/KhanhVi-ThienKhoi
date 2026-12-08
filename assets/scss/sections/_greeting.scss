@@ -69,13 +69,13 @@
 
             .wife-name,
             .husband-name {
-                width: 32%;
+                width: 36%;
                 @include flex-center;
             }
 
             p {
                 display: block;
-                font-size: 16px;
+                font-size: 21px;
                 font-family: '1FTV-VIP-Bengoda', sans-serif;
                 font-weight: 300;
                 color: $secondary-color;
@@ -105,7 +105,7 @@
                 }
 
                 p {
-                    font-size: calc((16 / 500) * 100vw);
+                    font-size: calc((21 / 500) * 100vw);
                 }
             }
         }

@@ -30,21 +30,22 @@
         aspect-ratio: 368 / 729;
         position: relative;
         z-index: 1;
-        padding: 5% 7%;
+        padding: 5% 5%;
     }
 
     h2.title {
         font-size: 18px;
         font-weight: 300;
         color: $secondary-color;
-        margin-top: 5%;
+        margin-top: 0%;
     }
 
     p.subtext {
         text-align: justify;
         text-align-last: center;
         line-height: 180%;
-        margin: 5% 0;
+        margin: 2% 0 5%;
+        font-size: 14px;
     }
 
     #rsvp-form {
@@ -61,9 +62,9 @@
 
         .radio-button {
             @include flex-center;
-            font-size: .8em;
+            font-size: 12px;
             padding: 1% 0;
-            width: 138px;
+            width: 152px;
             aspect-ratio: 138 / 32;
             border-radius: 6px;
             border: 1px solid $secondary-color;
@@ -91,11 +92,12 @@
             box-sizing: border-box;
             outline: none;
             background-color: transparent;
-            font-size: 11.2px;
+            font-size: 13px;
         }
 
         input.input-text::placeholder {
-            font-size: .8em;
+            font-weight: bold;
+            color: black;
         }
 
         textarea.input-text {
@@ -121,7 +123,7 @@
     .form-group.options-group {
         display: flex;
         justify-content: space-between;
-        margin-top: 29%;
+        margin-top: 18%;
     }
 
     .form-group.relation-group {
@@ -163,7 +165,7 @@
             text-decoration: none;
             display: inline-block;
             border-radius: 8px;
-            font-size: 11px;
+            font-size: 13px;
             cursor: pointer;
         }
 
@@ -183,19 +185,18 @@
             font-size: calc((18/ 500) * 100vw);
         }
 
-
         p.subtext {
-            font-size: calc(($base-font-size / 500px) * 100vw);
+            font-size: calc((14px / 500px) * 100vw);
         }
 
         .form-group {
             .radio-button {
-                font-size: 1.8vw;
-                width: 27.5vw;
+                font-size: calc((12px / 500px) * 100vw);
+                width: calc((152px / 500px) * 100vw);
             }
 
             input.input-text {
-                font-size: 2.25vw;
+                font-size: calc((13px / 500px) * 100vw);
             }
 
             textarea.input-text {
@@ -215,7 +216,7 @@
 
         .form-actions {
             button.btn {
-                font-size: 2.2vw;
+                font-size: calc((13px / 500px) * 100vw);
             }
         }
     }

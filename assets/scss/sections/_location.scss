@@ -104,16 +104,17 @@
             margin: 4% 0 5%;
 
             img {
-                max-width: 37px;
+                max-width: 48px;
                 width: 100%;
                 height: auto;
             }
         }
 
         .title {
-            font-size: 16.38px;
+            font-size: 27px;
             color: #eeede8ff;
             margin-bottom: 5%;
+            font-weight: bold;
         }
 
         .time-box {
@@ -140,10 +141,11 @@
                 }
 
                 .description {
-                    width: 60%;
-                    font-size: 13.77px;
+                    width: 71%;
+                    font-size: 17px;
                     color: #eeede8ff;
                     text-align: left;
+                    font-weight: bold;
                 }
             }
 
@@ -209,12 +211,12 @@
         .timeline {
             .logo {
                 img {
-                    max-width: calc((37 / 500) * 100vw);
+                    max-width: calc((48 / 500) * 100vw);
                 }
             }
 
             .title {
-                font-size: 3.3vw;
+                font-size: calc((27 / 500) * 100vw);
             }
 
             .time-box {
@@ -228,7 +230,7 @@
                     }
 
                     .description {
-                        font-size: 2.7vw;
+                        font-size: calc((17 / 500) * 100vw);
                     }
                 }
 
