@@ -469,11 +469,12 @@ header {
         align-items: center; }
       .greeting .content .signature p {
         display: block;
-        font-size: 21px;
+        font-size: 24px;
         font-family: '1FTV-VIP-Bengoda', sans-serif;
         font-weight: 300;
         color: #5a3a21ff;
-        padding: 0; }
+        padding: 0;
+        margin: 0; }
   @media (max-width: 500px) {
     .greeting .content {
       max-width: calc((364 / 500) * 100vw); }
@@ -484,7 +485,7 @@ header {
       .greeting .content .signature .img-box img.logo-couple {
         width: calc((35 / 500) * 100vw); }
       .greeting .content .signature p {
-        font-size: calc((21 / 500) * 100vw); } }
+        font-size: calc((24 / 500) * 100vw); } }
 
 @use "../variables" as *;
 .couple {
@@ -558,7 +559,7 @@ header {
     .couple .couple-names .script-name {
       font-size: calc((36 / 500) * 100vw); }
     .couple .couple-names .ampersand {
-      font-size: 10vw; }
+      font-size: calc((35 / 500) * 100vw); }
     .couple .date-time .lunar-date {
       font-size: 3.65vw; }
     .couple .guest-note {
@@ -640,7 +641,7 @@ header {
       margin-bottom: 5%;
       font-weight: bold; }
     .location .timeline .time-box {
-      width: 40%; }
+      width: 46%; }
       .location .timeline .time-box .timeline-item {
         display: flex;
         justify-content: center;
@@ -964,9 +965,8 @@ header {
       box-sizing: border-box;
       outline: none;
       background-color: transparent;
-      font-size: 13px; }
+      font-size: 14px; }
     .rsvp .form-group input.input-text::placeholder {
-      font-weight: bold;
       color: black; }
     .rsvp .form-group textarea.input-text {
       font-size: 11px;
@@ -1033,7 +1033,7 @@ header {
       font-size: calc((12px / 500px) * 100vw);
       width: calc((152px / 500px) * 100vw); }
     .rsvp .form-group input.input-text {
-      font-size: calc((13px / 500px) * 100vw); }
+      font-size: calc((14px / 500px) * 100vw); }
     .rsvp .form-group textarea.input-text {
       font-size: 1.8vw; }
     .rsvp .wish-box h2 {
