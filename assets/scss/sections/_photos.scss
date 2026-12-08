@@ -61,7 +61,6 @@
                         object-fit: cover;
                     }
                 }
-
             }
 
             .column:last-child {
@@ -85,7 +84,15 @@
         }
 
         div:nth-child(even) {
-            flex-direction: row-reverse;
+            .column:first-child {
+                aspect-ratio: 164 / 134;
+                max-width: 164px;
+            }
+
+            .column:last-child {
+                aspect-ratio: 246 / 132;
+                max-width: 246px;
+            }
         }
 
         // .row:last-child {
@@ -190,6 +197,15 @@
                     .img-box {}
                 }
             }
+            div:nth-child(even) {
+            .column:first-child {
+                max-width: calc((164 / 500) * 100vw);
+            }
+
+            .column:last-child {
+                max-width: calc((246 / 500) * 100vw);
+            }
+        }
         }
 
         .swiper-button-prev,
