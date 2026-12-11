@@ -17,6 +17,16 @@
         position: relative;
         padding-bottom: 5%;
 
+        &.nhagai {
+            .couple-name {
+                font-family: $font-BlushingRose;
+                text-transform: uppercase;
+                font-size: 27px;
+                letter-spacing: 2px;
+                line-height: 1.8;
+            }
+        }
+
         .logo {
             position: absolute;
             top: 3%;
@@ -43,6 +53,13 @@
         }
 
         @media (max-width: 500px) {
+            &.nhagai {
+                .couple-name {
+                    font-size: calc((27 / 500) * 100vw);
+                    letter-spacing: calc((2 / 500) * 100vw);
+                }
+            }
+
             .logo {
 
                 img {

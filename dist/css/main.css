@@ -384,6 +384,12 @@ header {
     flex-direction: column;
     position: relative;
     padding-bottom: 5%; }
+    .hero .content.nhagai .couple-name {
+      font-family: "Blushing-Rose", sans-serif;
+      text-transform: uppercase;
+      font-size: 27px;
+      letter-spacing: 2px;
+      line-height: 1.8; }
     .hero .content .logo {
       position: absolute;
       top: 3%;
@@ -401,6 +407,9 @@ header {
       font-size: 38px;
       font-family: "UVNKeChuyen3", sans-serif; }
     @media (max-width: 500px) {
+      .hero .content.nhagai .couple-name {
+        font-size: calc((27 / 500) * 100vw);
+        letter-spacing: calc((2 / 500) * 100vw); }
       .hero .content .logo img {
         max-width: calc((60 / 500) * 100vw); }
       .hero .content .subtext {
@@ -438,6 +447,9 @@ header {
     display: flex;
     justify-content: center;
     flex-direction: column; }
+    .greeting .content.nhagai .signature p {
+      font-family: "Manchester", sans-serif;
+      font-size: 13px; }
     .greeting .content h2 {
       font-size: 18px;
       font-weight: 300;
@@ -478,6 +490,8 @@ header {
   @media (max-width: 500px) {
     .greeting .content {
       max-width: calc((364 / 500) * 100vw); }
+      .greeting .content.nhagai .signature p {
+        font-size: calc((13px / 500px) * 100vw); }
       .greeting .content h2 {
         font-size: calc((18px / 500px) * 100vw); }
       .greeting .content p {
@@ -499,6 +513,16 @@ header {
   padding: 30% 5% 6%;
   color: #2c2722ff;
   text-align: center; }
+  .couple.nhagai .couple-names {
+    margin-top: 1%; }
+    .couple.nhagai .couple-names .role {
+      font-size: 15px; }
+  .couple.nhagai .date-time .date {
+    font-size: 38px; }
+  .couple.nhagai .date-time .lunar-date {
+    font-size: 15px; }
+  .couple.nhagai .guest-note {
+    font-size: 15px; }
   .couple .family-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -548,6 +572,14 @@ header {
     font-style: italic;
     line-height: 1.65; }
   @media (max-width: 500px) {
+    .couple.nhagai .couple-names .role {
+      font-size: calc((15 / 500) * 100vw); }
+    .couple.nhagai .date-time .date {
+      font-size: calc((38 / 500) * 100vw); }
+    .couple.nhagai .date-time .lunar-date {
+      font-size: calc((15 / 500) * 100vw); }
+    .couple.nhagai .guest-note {
+      font-size: calc((15 / 500) * 100vw); }
     .couple .family-row {
       font-size: 3.05vw; }
     .couple .family-row span {
@@ -961,6 +993,7 @@ header {
       padding: 3% 3%;
       border-radius: 6px;
       border: 1px solid #5a3a21ff;
+      font-family: "Lora", sans-serif;
       text-decoration: none;
       box-sizing: border-box;
       outline: none;

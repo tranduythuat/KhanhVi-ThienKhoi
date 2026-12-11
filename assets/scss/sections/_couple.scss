@@ -16,6 +16,30 @@
     color: $primary-color;
     text-align: center;
 
+    &.nhagai {
+        .couple-names {
+            margin-top: 1%;
+
+            .role {
+                font-size: 15px;
+            }
+        }
+
+        .date-time {
+            .date {
+                font-size: 38px;
+            }
+
+            .lunar-date {
+                font-size: 15px;
+            }
+        }
+
+        .guest-note {
+            font-size: 15px;
+        }
+    }
+
     .family-row {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -87,6 +111,28 @@
     }
 
     @media (max-width: 500px) {
+        &.nhagai {
+            .couple-names {
+                .role {
+                    font-size: calc((15 / 500) * 100vw);
+                }
+            }
+
+            .date-time {
+                .date {
+                    font-size: calc((38 / 500) * 100vw);
+                }
+
+                .lunar-date {
+                    font-size: calc((15 / 500) * 100vw);
+                }
+            }
+
+            .guest-note {
+                font-size: calc((15 / 500) * 100vw);
+            }
+        }
+
         .family-row {
             font-size: 3.05vw;
         }

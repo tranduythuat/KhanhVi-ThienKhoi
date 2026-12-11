@@ -35,6 +35,15 @@
         justify-content: center;
         flex-direction: column;
 
+        &.nhagai {
+            .signature {
+                p {
+                    font-family: $font-Manchester;
+                    font-size: 13px;
+                }
+            }
+        }
+
         h2 {
             font-size: 18px;
             font-weight: 300;
@@ -88,6 +97,14 @@
     @media (max-width: 500px) {
         .content {
             max-width: calc((364 / 500) * 100vw);
+
+            &.nhagai {
+                .signature {
+                    p {
+                        font-size: calc((13px / 500px) * 100vw);
+                    }
+                }
+            }
 
             h2 {
                 font-size: calc((18px / 500px) * 100vw);
