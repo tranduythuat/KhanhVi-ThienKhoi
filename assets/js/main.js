@@ -668,7 +668,7 @@
       didOpen: () => Swal.showLoading(),
     });
 
-    const sheetURL = "https://script.google.com/macros/s/AKfycbwb0uuPQmSLQFfGjv_poZjnY9UmvMYf4LcE0gliWj6z1GOngVp_Bj8bJgDC-Wacacle/exec?sheet=confirm";
+    const sheetURL = `https://script.google.com/macros/s/AKfycbzvgMRZDrU2U8LgRyqdFEzd9JOF_zytdFgucCO0FIn9Kh_EgJ0b6FVg6oG_7c2wZNP1/exec?sheet=${formType}`;
     // const sheetURL = formType === "nhatrai"
     //   ? "https://script.google.com/macros/s/AKfycbxqjlj3MXg9rzKcg-4XSdg24aR9zObC2iNDPQDGD9VtS-pFMlitYMFrDTyD_wzF0Og6vQ/exec?sheet=nha_trai"
     //   : "https://script.google.com/macros/s/AKfycbxqjlj3MXg9rzKcg-4XSdg24aR9zObC2iNDPQDGD9VtS-pFMlitYMFrDTyD_wzF0Og6vQ/exec?sheet=nha_gai";
@@ -744,12 +744,12 @@
     // }
 
     const form = document.forms["rsvpForm"];
-    const form_nhatrai = document.forms["rsvpForm_nhatrai"];
+    const form_nhatrai = document.forms["rsvpForm-nhagai"];
     if (form) {
-      form.addEventListener("submit", (e) => handleFormSubmit(e, "nhagai", "vi"));
+      form.addEventListener("submit", (e) => handleFormSubmit(e, "confirm", "vi"));
     }
     if (form_nhatrai) {
-      form_nhatrai.addEventListener("submit", (e) => handleFormSubmit(e, "nhatrai", "vi"));
+      form_nhatrai.addEventListener("submit", (e) => handleFormSubmit(e, "nha-gai", "vi"));
     }
   }
 
